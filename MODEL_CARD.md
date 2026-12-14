@@ -1,0 +1,1 @@
+Get-Content .\data\customers.csv -TotalCount 6
